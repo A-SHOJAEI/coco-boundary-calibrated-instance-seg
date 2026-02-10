@@ -1,0 +1,45 @@
+experiment:
+  name: smoke
+  output_dir: runs
+  variants:
+    - name: baseline
+      model:
+        num_classes: 2
+        boundary:
+          enabled: false
+    - name: boundary_on
+      model:
+        num_classes: 2
+        boundary:
+          enabled: true
+          loss: bce   # {bce, dice}
+          weight: 1.0
+          radius_px: 1
+
+data:
+  dataset: synthetic   # {synthetic, coco}
+  num_images: 20
+  image_size: 192
+  max_instances: 3
+
+train:
+  device: auto
+  seed: 1337
+  deterministic: true
+  use_deterministic_algorithms: false
+  amp: false
+  batch_size: 2
+  num_workers: 2
+  epochs: 1
+  lr: 0.002
+  weight_decay: 0.0001
+  log_every: 5
+  save_every_epochs: 1
+
+eval:
+  device: auto
+  num_images: 10
+  iou_match_threshold: 0.5
+  boundary_tolerance_px: 1
+  ece_bins: 10
+

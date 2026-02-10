@@ -1,0 +1,50 @@
+experiment:
+  name: coco_baseline_vs_boundary
+  output_dir: runs
+  variants:
+    - name: baseline
+      model:
+        num_classes: 91
+        boundary:
+          enabled: false
+    - name: boundary_on
+      model:
+        num_classes: 91
+        boundary:
+          enabled: true
+          loss: bce
+          weight: 0.5
+          radius_px: 2
+
+data:
+  dataset: coco
+  coco_root: data/coco
+  train_ann: annotations/instances_train2017.json
+  val_ann: annotations/instances_val2017.json
+  train_images: train2017
+  val_images: val2017
+  cache_dir: data/cache
+  # Optional: use subsets for development (set to null for full dataset).
+  train_max_images: 5000
+  val_max_images: 500
+
+train:
+  device: auto
+  seed: 1337
+  deterministic: true
+  use_deterministic_algorithms: false
+  amp: true
+  batch_size: 2
+  num_workers: 8
+  epochs: 12
+  lr: 0.01
+  weight_decay: 0.0001
+  log_every: 50
+  save_every_epochs: 1
+
+eval:
+  device: auto
+  iou_match_threshold: 0.5
+  boundary_tolerance_px: 2
+  ece_bins: 15
+

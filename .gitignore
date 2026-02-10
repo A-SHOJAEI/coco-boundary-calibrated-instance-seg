@@ -1,0 +1,22 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Autopilot input (not part of the standalone project)
+_autopilot/
+
+# Data / runs / artifacts
+data/*
+!data/manifests/
+!data/manifests/**
+runs/*
+artifacts/*
+!artifacts/.gitkeep
+
+# Logs
+*.log
