@@ -1,0 +1,46 @@
+{
+  "experiment": {
+    "config_path": "configs/smoke.yaml",
+    "dataset": "synthetic",
+    "name": "smoke",
+    "variants": [
+      "baseline",
+      "boundary_on"
+    ]
+  },
+  "generated_at": "2026-02-20T06:10:13.639009+00:00",
+  "variants": {
+    "baseline": {
+      "counts": {
+        "images": 10,
+        "matched_pairs": 0
+      },
+      "dataset": "synthetic",
+      "metrics": {
+        "aurc_iou": 0.0,
+        "ece_iou": 0.0,
+        "images_per_sec": 5.737636385523709,
+        "mean_boundary_f1": 0.0,
+        "mean_mask_iou": 0.0,
+        "nll_iou": 0.0
+      },
+      "variant": "baseline"
+    },
+    "boundary_on": {
+      "counts": {
+        "images": 10,
+        "matched_pairs": 0
+      },
+      "dataset": "synthetic",
+      "metrics": {
+        "aurc_iou": 0.0,
+        "ece_iou": 0.0,
+        "images_per_sec": 6.741594633218094,
+        "mean_boundary_f1": 0.0,
+        "mean_mask_iou": 0.0,
+        "nll_iou": 0.0
+      },
+      "variant": "boundary_on"
+    }
+  }
+}

@@ -63,17 +63,17 @@ Exactly two variants (see `configs/smoke.yaml` and `configs/coco_baseline_vs_bou
 
 ## Results (Committed Artifacts)
 
-The checked-in artifacts correspond to a **smoke run** (synthetic dataset), generated at `2026-02-10T07:52:54Z` using `configs/smoke.yaml`:
+The checked-in artifacts correspond to a **smoke run** (synthetic dataset), generated at `2026-02-20T06:10:13Z` using `configs/smoke.yaml`:
 
 - Machine-readable: `artifacts/results.json`
 - Human report (Table "Variants"): `artifacts/report.md`
 
-Table 1 reproduces the exact values from `artifacts/report.md`:
+Table 1 reproduces the exact values from `artifacts/results.json`:
 
 | variant | mean_mask_iou | mean_boundary_f1 | ece_iou | nll_iou | aurc_iou | imgs/s |
 | --- | --- | --- | --- | --- | --- | --- |
-| baseline | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 12.6068 |
-| boundary_on | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 25.1201 |
+| baseline | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 5.7376 |
+| boundary_on | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 6.7416 |
 
 Important context from `artifacts/results.json` / `runs/smoke/eval_aggregate.json`:
 
